@@ -2,6 +2,18 @@ const express = require('express');
 const dotenv = require('dotenv');
 const cors = require('cors');
 const connectDB = require('./config/db');
+const path = require('path');
+
+// Load environment variables
+dotenv.config();
+
+// CORS Configuration
+const corsOptions = {
+  origin: process.env.CORS_ORIGIN || 'https://invest-website-bqdr.vercel.app',
+  credentials: true,
+  optionsSuccessStatus: 200
+};
+
 const authRoutes = require('./routes/authRoutes');
 const homeRoutes = require('./routes/homeRoutes');
 const teamRoutes = require('./routes/teamRoutes');
