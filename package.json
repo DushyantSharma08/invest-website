@@ -1,0 +1,15 @@
+{
+  "name": "invest-website",
+  "private": true,
+  "workspaces": [
+    "Server"
+  ],
+  "scripts": {
+    "start": "cd Server && npm start",
+    "install": "cd Server && npm install",
+    "build": "cd Server && npm install"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
